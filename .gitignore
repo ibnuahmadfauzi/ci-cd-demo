@@ -1,0 +1,2 @@
+# Folder node_modules berisi library npm, tidak perlu dimasukkan ke git
+node_modules/
